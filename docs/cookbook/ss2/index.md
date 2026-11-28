@@ -19,12 +19,13 @@ como remover — **separado por ambiente**.
 | Sistema | Guia | Estado |
 | --- | --- | --- |
 | **[Windows](windows.md)** | Serviço do Windows (SCM) | **Disponível** |
-| **macOS** | *(launchd)* | Em breve |
+| **[macOS](macos.md)** | LaunchAgent (launchd) | **Disponível** |
 | **Linux** | *(systemd)* | Em breve |
 
-Hoje o agente é **Windows-first**. macOS e Linux estão no horizonte (a biblioteca
-de serviço usada — `kardianos/service` — já cobre launchd e systemd), mas os
-coletores nativos ainda são do Windows. Comece por **[Windows](windows.md)**.
+**Windows** e **macOS** já têm agente completo (coletores nativos + serviço).
+**Linux** está no horizonte (a biblioteca de serviço usada — `kardianos/service`
+— já cobre systemd), mas os coletores nativos ainda faltam. Escolha o seu sistema
+na tabela acima.
 
 ## O nome que importa
 
