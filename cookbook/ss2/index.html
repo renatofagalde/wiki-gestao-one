@@ -1217,9 +1217,9 @@ backend <strong>autoriza</strong>.</p>
 <td><strong>Disponível</strong></td>
 </tr>
 <tr>
-<td><strong>macOS</strong></td>
-<td><em>(launchd)</em></td>
-<td>Em breve</td>
+<td><strong><a href="macos/">macOS</a></strong></td>
+<td>LaunchAgent (launchd)</td>
+<td><strong>Disponível</strong></td>
 </tr>
 <tr>
 <td><strong>Linux</strong></td>
@@ -1228,9 +1228,10 @@ backend <strong>autoriza</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>Hoje o agente é <strong>Windows-first</strong>. macOS e Linux estão no horizonte (a biblioteca
-de serviço usada — <code>kardianos/service</code> — já cobre launchd e systemd), mas os
-coletores nativos ainda são do Windows. Comece por <strong><a href="windows/">Windows</a></strong>.</p>
+<p><strong>Windows</strong> e <strong>macOS</strong> já têm agente completo (coletores nativos + serviço).
+<strong>Linux</strong> está no horizonte (a biblioteca de serviço usada — <code>kardianos/service</code>
+— já cobre systemd), mas os coletores nativos ainda faltam. Escolha o seu sistema
+na tabela acima.</p>
 <h2 id="o-nome-que-importa">O nome que importa<a class="headerlink" href="#o-nome-que-importa" title="Permanent link">&para;</a></h2>
 <p>Ao longo de todo este guia aparecem dois nomes — não confunda:</p>
 <table>
