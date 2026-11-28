@@ -24,6 +24,27 @@ e `launchctl unload`.
 
 ---
 
+## Compatibilidade e versão
+
+| Item | Valor |
+| --- | --- |
+| **macOS mínimo** | **11 Big Sur** ou mais novo (testado do Big Sur às versões atuais) |
+| **Arquitetura** | binário **universal** — Apple Silicon (arm64) **e** Intel (amd64) |
+| **Versão do agente** | `M<nnn>-<build>`, ex. **`M001-72a90c5`** |
+
+**A legenda da versão** identifica com precisão o binário em execução:
+
+- prefixo **`M`** = build **macOS** (o agente Windows usa **`W`**);
+- **`<nnn>`** = número da versão do cliente macOS;
+- **`<build>`** = o commit do build (git short sha).
+
+Onde conferir: a **primeira linha** do `--foreground` imprime, por exemplo,
+`app-ss2-agente M001-72a90c5`; o **portal** mostra o mesmo valor na coluna de
+versão do agente. Use-a para garantir que a máquina está rodando exatamente o
+build esperado.
+
+---
+
 ## 1. Privilégio: roda como SEU usuário (sem `sudo`)
 
 O agente se instala como **LaunchAgent por-usuário** — o `.plist` vai para a
