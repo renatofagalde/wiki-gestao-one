@@ -71,10 +71,25 @@ nav:
           - 12 · Proposta e emissão da apólice: cookbook/corretora/12-proposta-apolice.md
           - 13 · Confirmar as comissões: cookbook/corretora/13-confirmar-comissoes.md
           - 14 · Recebíveis — o dinheiro: cookbook/corretora/14-recebiveis.md
-      - SS2 (Agente):
-          - Visão geral: cookbook/ss2/index.md
-          - Windows: cookbook/ss2/windows.md
-          - macOS: cookbook/ss2/macos.md
-          - Linux: cookbook/ss2/linux.md
+      - SS2:
+          - Painel Web:
+              - Visão geral: cookbook/ss2/painel-web/index.md
+              - Dashboards: cookbook/ss2/painel-web/dashboards.md
+              - Dispositivos: cookbook/ss2/painel-web/dispositivos.md
+              - Perfis de captura: cookbook/ss2/painel-web/perfis-captura.md
+              - Sessões: cookbook/ss2/painel-web/sessoes.md
+              - Atividades: cookbook/ss2/painel-web/atividades.md
+              - Programas: cookbook/ss2/painel-web/programas.md
+              - Capturas: cookbook/ss2/painel-web/capturas.md
+              - Eventos: cookbook/ss2/painel-web/eventos.md
+              - Palavras-chave: cookbook/ss2/painel-web/palavras-chave.md
+              - Alertas: cookbook/ss2/painel-web/alertas.md
+              - Staff (plataforma): cookbook/ss2/painel-web/staff.md
+          - Agentes:
+              - Visão geral: cookbook/ss2/index.md
+              - Windows: cookbook/ss2/windows.md
+              - macOS: cookbook/ss2/macos.md
+              - Android (APK): cookbook/ss2/android.md
+              - Linux: cookbook/ss2/linux.md
       - WebFlow: cookbook/webflow.md
       - TISS: cookbook/tiss.md

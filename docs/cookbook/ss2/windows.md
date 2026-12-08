@@ -55,8 +55,8 @@ Service Control Manager (SCM) e você vê `Access is denied`.
 Baixe pelo **portal (módulo ss2)**. O pipeline publica o binário privado no S3 e
 o portal entrega um link presignado. O **ambiente (dev/prd) vem fixo no binário**
 — não há o que configurar depois do download. O agente **não se auto-atualiza**:
-trocar de versão é sempre `uninstall` → apagar o `.exe` → baixar o novo → instalar
-(ver §7).
+trocar de versão é sempre parar → desregistrar → baixar o novo → instalar
+(passo a passo com rollback na **§7c**).
 
 ---
 
@@ -194,23 +194,118 @@ Remove-Item .\app-ss2-agente.exe           # agora o arquivo apaga
 Se ainda assim não apagar (raro), **reinicie a máquina** e apague — o “marcado
 para remoção” some no boot.
 
-### Trocar por uma versão nova
+### 7c. Atualizar para uma nova versão (com rollback)
 
-O agente **não se auto-atualiza**. A troca é sempre:
+O agente **não se auto-atualiza**. O passo a passo abaixo **para o serviço,
+guarda o binário antigo como backup** (para rollback rápido) e sobe o novo. Tudo
+num terminal **Administrador**, na pasta onde está o `.exe`.
 
-```
-uninstall  →  apagar o .exe  →  baixar o novo (portal)  →  install / rodar o novo
-```
+!!! tip "Por que renomear em vez de apagar"
+    Guardar o `.exe` atual como `app-ss2-agente.exe_vNNN` deixa um **rollback
+    local**: se a versão nova apresentar problema, basta parar/remover, apagar a
+    nova e **renomear o backup de volta** para `app-ss2-agente.exe`
+    (ver *Rollback rápido*, no fim desta seção).
 
-Depois de baixar o novo, duas formas equivalentes de subir:
+**1. Baixe o `.exe` novo** pelo portal (módulo ss2) — ele cai em `Downloads`.
+
+!!! note "O nome veio com ` (1)`?"
+    Se já houver um `app-ss2-agente.exe` em `Downloads`, o navegador salva o novo
+    como **`app-ss2-agente (1).exe`** (depois `(2)`, etc.). Use o **nome exato**
+    do arquivo baixado no `cp` do passo 4.
+
+**2. Pare e desregistre o serviço atual:**
 
 ```powershell
-app-ss2-agente.exe install     # registra (start automático no boot)
-app-ss2-agente.exe start       # inicia agora, sem esperar o boot
+cd C:\gestao-one\ss2
+
+app-ss2-agente.exe stop        # se disser "serviço não foi iniciado", ignore
+app-ss2-agente.exe uninstall
+
+# destrava o .exe: mata o processo-serviço (sessão 0) e o worker (sessão do usuário)
+Stop-Process -Name app-ss2-agente -Force -ErrorAction SilentlyContinue
 ```
 
-Ou **duplo clique no `.exe` novo como Admin** (sem argumento): auto-instala,
-inicia e sai.
+**3. Guarde o binário antigo como backup** (incremente o número a cada troca):
+
+```powershell
+dir   # veja qual foi o último _vNNN já existente
+
+# renomeia o atual como backup (ex.: _v003 se o último backup foi _v002)
+mv .\app-ss2-agente.exe .\app-ss2-agente.exe_v003
+```
+
+**4. Copie o novo** de `Downloads` para a pasta, já com o nome final
+`app-ss2-agente.exe`:
+
+```powershell
+cp 'C:\Users\<voce>\Downloads\app-ss2-agente (1).exe' .\app-ss2-agente.exe
+dir   # confira: o app-ss2-agente.exe novo + os _vNNN de backup
+```
+
+**5. Suba o novo** rodando **sem argumento** (auto-instala com start no boot e
+inicia na hora):
+
+```powershell
+app-ss2-agente.exe
+```
+
+Ele imprime a identidade e a **versão do binário**, e confirma a instalação:
+
+```text
+app-ss2-agente W0004-b48a016
+  ambiente : dev
+  base URL : https://apid.gestao.one
+  usuário  : user
+  host     : wdeveloper
+  MAC      : 00-13-EF-10-05-62
+  IP       : 192.168.18.188
+serviço "AppSS2Agente" instalado (auto-start) e iniciado.
+```
+
+!!! tip "Confirme QUAL build subiu"
+    A versão impressa é **`W<seq>-<git sha>`** (ex.: `W0004-b48a016`). O sufixo
+    `-<sha>` identifica o commit exato — compare-o com o esperado para ter certeza
+    de que o binário **novo** (e não o antigo) está rodando. A mesma string
+    aparece no portal, no `agent_version` da sessão.
+
+**6. (Opcional) Confira que o worker subiu.** O serviço roda na **sessão 0**
+(LocalSystem) e lança um **worker** na sessão de console de quem está logado — é
+o worker que efetivamente coleta:
+
+```powershell
+Get-CimInstance Win32_Process -Filter "Name='app-ss2-agente.exe'" |
+  Select-Object ProcessId, SessionId, CommandLine | Format-List
+```
+
+Devem aparecer **dois** processos — o serviço (`SessionId 0`, sem argumentos) e o
+worker (`SessionId` ≥ 1, com `--worker --url=...`):
+
+```text
+ProcessId   : 15524
+SessionId   : 0
+CommandLine : C:\gestao-one\ss2\app-ss2-agente.exe
+
+ProcessId   : 17696
+SessionId   : 2
+CommandLine : "C:\gestao-one\ss2\app-ss2-agente.exe" --worker --url=https://apid.gestao.one
+```
+
+!!! note "Só o processo da sessão 0 e nenhum worker?"
+    É normal **enquanto ninguém estiver logado no console** (ex.: logo após o
+    boot, na tela de logon): sem sessão de usuário não há onde coletar. Assim que
+    alguém faz logon, o serviço sobe o worker sozinho. Se continuar **sem worker
+    com um usuário logado**, veja os eventos em **§9** (fonte `AppSS2Agente`).
+
+!!! info "Rollback rápido"
+    Deu problema na versão nova? Volte para o backup `_vNNN`:
+    ```powershell
+    app-ss2-agente.exe stop
+    app-ss2-agente.exe uninstall
+    Stop-Process -Name app-ss2-agente -Force -ErrorAction SilentlyContinue
+    Remove-Item .\app-ss2-agente.exe                     # remove a versão nova
+    mv .\app-ss2-agente.exe_v003 .\app-ss2-agente.exe    # restaura o backup
+    app-ss2-agente.exe                                   # sobe a versão antiga
+    ```
 
 ---
 
@@ -296,6 +391,7 @@ No `sc query`, o campo **`STATE`** mostra `RUNNING`, `STOPPED` ou `STOP_PENDING`
 | Reiniciar | `app-ss2-agente.exe restart` |
 | Desativar sem remover | `sc config AppSS2Agente start= disabled` |
 | Remover de vez | `stop` → `uninstall` → apagar o `.exe` |
+| Atualizar (nova versão, com rollback) | `stop` → `uninstall` → renomear o antigo p/ `_vNNN` → copiar o novo → rodar sem flag (§7c) |
 | Destravar o arquivo p/ apagar | `Stop-Process -Name app-ss2-agente -Force` |
 | Testar em primeiro plano | `app-ss2-agente.exe --foreground` |
 | Apontar p/ backend local | `app-ss2-agente.exe --foreground --url=http://localhost:8080` |
