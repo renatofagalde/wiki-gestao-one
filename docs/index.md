@@ -18,10 +18,12 @@ atacando um gargalo real de um setor.
 
 ## Por que Corretora importa agora
 
-Hoje, a forma como corretoras de seguros pagam comissão é **rígida e nacional** —
-tabelas fixas, difíceis de ajustar à realidade de cada operação. O **Corretora**
-muda isso: traz **flexibilidade** de verdade sobre quem recebe, quanto e quando —
-por vendedor, por papel de time, pela casa, faixa a faixa de cada parcela.
+Hoje, **todas as corretoras de seguros trabalham com o mesmo mecanismo de
+comissionamento** — tabelas fixas, iguais para todo mundo e difíceis de ajustar à
+realidade de cada operação. Com o **Corretora**, vamos **revolucionar o mercado**:
+pela primeira vez a corretora tem **flexibilidade** de verdade sobre quem recebe,
+quanto e quando — por vendedor, por papel de time, pela casa, faixa a faixa de
+cada parcela.
 
 É a diferença entre *"a regra é essa e pronto"* e *"a regra da sua corretora vira
 software, e você vê em reais antes de vender"*.
