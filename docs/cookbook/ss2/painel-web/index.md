@@ -44,7 +44,6 @@ tempo, palavras-chave, dispositivos).
 | **[Eventos](eventos.md)** | Dispositivos conectados e cópias de arquivo. |
 | **[Palavras-chave](palavras-chave.md)** | Termos que, no título da janela, geram alerta. |
 | **[Alertas](alertas.md)** | Alertas disparados pelas palavras-chave. |
-| **[Staff (plataforma)](staff.md)** | Visão do dono da plataforma (owner-infra) — não é da corretora. |
 
 ---
 
