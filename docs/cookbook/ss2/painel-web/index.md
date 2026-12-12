@@ -35,6 +35,7 @@ tempo, palavras-chave, dispositivos).
 | Área | Para que serve |
 | --- | --- |
 | **[Dashboards](dashboards.md)** | Produtividade: painel do gestor, metas por site, horas trabalhadas, widget da Home. |
+| **[Pulse](pulse.md)** | O que é a nota de produtividade (0–100), como é calculada e onde os programas são categorizados. |
 | **[Dispositivos](dispositivos.md)** | Cadastrar/gerir as estações; baixar o agente; definir perfil por device. |
 | **[Perfis de captura](perfis-captura.md)** | **Configurações de tempo**: a cada quanto tira print, envia lote, webcam on/off, ocioso vermelho. |
 | **[Sessões](sessoes.md)** | Uma sessão por estação/dia: host, usuário, MAC, IPs, cliente, perfil, visto por último. |
@@ -44,7 +45,6 @@ tempo, palavras-chave, dispositivos).
 | **[Eventos](eventos.md)** | Dispositivos conectados e cópias de arquivo. |
 | **[Palavras-chave](palavras-chave.md)** | Termos que, no título da janela, geram alerta. |
 | **[Alertas](alertas.md)** | Alertas disparados pelas palavras-chave. |
-| **[Staff (plataforma)](staff.md)** | Visão do dono da plataforma (owner-infra) — não é da corretora. |
 
 ---
 
@@ -57,7 +57,8 @@ tempo, palavras-chave, dispositivos).
   próprio; se não tiver, **herda o do site**. O perfil efetivo é resolvido no
   **handshake** e gravado na [sessão](sessoes.md).
 - **Pulse** — nota **0–100** (50 = neutro) que pondera o tempo ativo pela
-  categoria dos programas. Base dos [dashboards](dashboards.md).
+  categoria dos programas. Base dos [dashboards](dashboards.md); detalhes em
+  [Pulse](pulse.md).
 - **Meta** — pulse mínimo por site; quem fica abaixo é destacado no painel.
 - **Ocioso vermelho** (`idle_red_seconds`) — limite de ociosidade que pinta a
   célula de [Atividades](atividades.md); device vence sobre site.

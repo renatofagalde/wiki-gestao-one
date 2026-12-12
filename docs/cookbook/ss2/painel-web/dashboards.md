@@ -4,9 +4,10 @@ As telas de **produtividade**: o panorama do gestor, as metas por site e o
 relatório de horas. Tudo gira em torno do **pulse**.
 
 !!! abstract "Pulse"
-    Nota **0–100** (50 = neutro) que pondera o **tempo ativo** pela **categoria**
-    dos programas usados. Cores por faixa: **≥70** ótimo, **≥50** ok, **≥30**
-    atenção, **<30** ruim.
+    A nota **0–100** (50 = neutro) de produtividade: pondera o **tempo ativo**
+    pela **categoria** dos programas usados. **O que é, como é calculado e onde
+    os programas são configurados** → página **[Pulse](pulse.md)**.
+    Cores por faixa: **≥70** ótimo · **≥50** ok · **≥30** atenção · **<30** ruim.
 
 ---
 
