@@ -84,7 +84,6 @@ nav:
               - Eventos: cookbook/ss2/painel-web/eventos.md
               - Palavras-chave: cookbook/ss2/painel-web/palavras-chave.md
               - Alertas: cookbook/ss2/painel-web/alertas.md
-              - Staff (plataforma): cookbook/ss2/painel-web/staff.md
           - Agentes:
               - Visão geral: cookbook/ss2/index.md
               - Windows: cookbook/ss2/windows.md
