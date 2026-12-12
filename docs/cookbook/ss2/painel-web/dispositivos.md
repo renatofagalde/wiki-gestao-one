@@ -2,7 +2,7 @@
 
 Cadastro e gestão das **estações monitoradas**. Regra de ouro: **o agente só
 envia dados de um dispositivo cadastrado aqui** — um MAC desconhecido é barrado
-(e vira registro em [Não cadastrados](staff.md)).
+(e vira uma tentativa de acesso negada).
 
 ---
 
