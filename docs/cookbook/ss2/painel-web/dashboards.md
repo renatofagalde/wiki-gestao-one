@@ -3,10 +3,25 @@
 As telas de **produtividade**: o panorama do gestor, as metas por site e o
 relatório de horas. Tudo gira em torno do **pulse**.
 
-!!! abstract "Pulse"
-    Nota **0–100** (50 = neutro) que pondera o **tempo ativo** pela **categoria**
-    dos programas usados. Cores por faixa: **≥70** ótimo, **≥50** ok, **≥30**
-    atenção, **<30** ruim.
+!!! abstract "O que é o Pulse"
+    O **Pulse** é a **nota de produtividade** de um colaborador num período: um
+    número de **0 a 100**, onde **50 é neutro**. Ele **não** mede *quanto* tempo
+    a pessoa ficou na máquina — mede a **qualidade** do tempo ativo, pesando-o
+    pela **categoria** dos programas usados (produtivo puxa pra cima,
+    improdutivo puxa pra baixo, neutro não mexe).
+
+    - **Acima de 50** — o tempo ativo foi predominantemente em programa produtivo.
+    - **50** — equilíbrio, ou **sem atividade medida** no período.
+    - **Abaixo de 50** — predominou programa improdutivo.
+
+    **Cores por faixa:** **≥70** ótimo · **≥50** ok · **≥30** atenção · **<30** ruim.
+
+!!! quote "Sob o capô"
+    `pulse = 50 + 25 × (tempo_ativo_ponderado ÷ tempo_ativo)`. O peso médio por
+    tempo ativo vai de **−2 a +2** — daí o **×25**, que abre 50 pontos para cada
+    lado — e o resultado é travado entre **0 e 100**. Sem tempo ativo → **50**.
+    A mesma fórmula vale para o pulse do **dia** e para o do **período** (não
+    divergem).
 
 ---
 
