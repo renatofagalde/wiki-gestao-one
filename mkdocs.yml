@@ -75,6 +75,7 @@ nav:
           - Painel Web:
               - Visão geral: cookbook/ss2/painel-web/index.md
               - Dashboards: cookbook/ss2/painel-web/dashboards.md
+              - Pulse: cookbook/ss2/painel-web/pulse.md
               - Dispositivos: cookbook/ss2/painel-web/dispositivos.md
               - Perfis de captura: cookbook/ss2/painel-web/perfis-captura.md
               - Sessões: cookbook/ss2/painel-web/sessoes.md
@@ -84,7 +85,6 @@ nav:
               - Eventos: cookbook/ss2/painel-web/eventos.md
               - Palavras-chave: cookbook/ss2/painel-web/palavras-chave.md
               - Alertas: cookbook/ss2/painel-web/alertas.md
-              - Staff (plataforma): cookbook/ss2/painel-web/staff.md
           - Agentes:
               - Visão geral: cookbook/ss2/index.md
               - Windows: cookbook/ss2/windows.md
