@@ -1,4 +1,4 @@
-# 15 · Conta corrente — o caixa
+# Conta corrente — o caixa
 
 Recebíveis mostra o **direito** (quanto cada pessoa tem a receber). A **conta
 corrente** mostra o **caixa**: o que **efetivamente entrou e saiu** da corretora.
@@ -174,7 +174,8 @@ unidade **abre o extrato** dela.
 
 ## Recebíveis × conta corrente
 
-Fecham o ciclo juntos, mas respondem a perguntas diferentes:
+Anda junto com os [Recebíveis](corretora/14-recebiveis.md): fecham o ciclo, mas
+respondem a perguntas diferentes:
 
 | | Recebíveis | Conta corrente |
 | --- | --- | --- |
