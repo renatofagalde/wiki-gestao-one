@@ -1,0 +1,2066 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Guias de uso do gestao.one para dono de corretora, gerente, financeiro e vendedor.">
+      
+      
+      
+        <link rel="canonical" href="https://renatofagalde.github.io/wiki-gestao-one/cookbook/corretora/15-conta-corrente/">
+      
+      
+        <link rel="prev" href="../14-recebiveis/">
+      
+      
+        <link rel="next" href="../../ss2/painel-web/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>15 · Conta corrente — o caixa - gestao.one — Guia de uso</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#15-conta-corrente-o-caixa" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../../.." title="gestao.one — Guia de uso" class="md-header__button md-logo" aria-label="gestao.one — Guia de uso" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            gestao.one — Guia de uso
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              15 · Conta corrente — o caixa
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Tema escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Tema escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Tema claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Tema claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="gestao.one — Guia de uso" class="md-nav__button md-logo" aria-label="gestao.one — Guia de uso" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    gestao.one — Guia de uso
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cookbook
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cookbook
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corretora
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Corretora
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-criar-conta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 · Criar sua conta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-criar-corretora/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 · Criar a corretora (onboarding)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-convidar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 · Convidar a equipe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-aceitar-convite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 · Aceitar o convite
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-perfil-acesso/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 · Atribuir perfil de acesso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 · Montar o time comercial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-operadoras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 · Catálogo — operadoras e produtos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-criar-plano/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8 · Criar o plano de comissão
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-faixas-rateio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 · Montar as faixas e o rateio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-cliente/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Cadastrar o cliente
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-lead/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · Abrir e converter o lead
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-proposta-apolice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Proposta e emissão da apólice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13-confirmar-comissoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 · Confirmar as comissões
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-recebiveis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 · Recebíveis — o dinheiro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 · Conta corrente — o caixa
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 · Conta corrente — o caixa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#151-credito-ou-debito-vem-do-tipo-nao-do-sinal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.1 · Crédito ou débito vem do tipo, não do sinal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#152-meu-extrato-o-que-e-meu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.2 · Meu extrato — o que é meu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#153-saldo-e-movimentos-o-caixa-da-unidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.3 · Saldo e movimentos — o caixa da unidade
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#154-novo-lancamento-registrar-na-mao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.4 · Novo lançamento — registrar na mão
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#155-saldo-consolidado-todas-as-unidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.5 · Saldo consolidado — todas as unidades
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recebiveis-conta-corrente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recebíveis × conta corrente
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SS2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SS2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_1" id="__nav_2_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Painel Web
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Painel Web
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/dashboards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/pulse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pulse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/dispositivos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dispositivos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/perfis-captura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Perfis de captura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/sessoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sessões
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/atividades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/programas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/capturas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capturas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/eventos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eventos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/palavras-chave/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Palavras-chave
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/painel-web/alertas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alertas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_2" id="__nav_2_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agentes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agentes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/windows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Windows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/macos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    macOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/android/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Android (APK)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ss2/linux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linux
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../webflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WebFlow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tiss/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TISS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#151-credito-ou-debito-vem-do-tipo-nao-do-sinal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.1 · Crédito ou débito vem do tipo, não do sinal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#152-meu-extrato-o-que-e-meu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.2 · Meu extrato — o que é meu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#153-saldo-e-movimentos-o-caixa-da-unidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.3 · Saldo e movimentos — o caixa da unidade
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#154-novo-lancamento-registrar-na-mao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.4 · Novo lançamento — registrar na mão
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#155-saldo-consolidado-todas-as-unidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.5 · Saldo consolidado — todas as unidades
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recebiveis-conta-corrente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recebíveis × conta corrente
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="15-conta-corrente-o-caixa">15 · Conta corrente — o caixa<a class="headerlink" href="#15-conta-corrente-o-caixa" title="Permanent link">&para;</a></h1>
+<p>Recebíveis mostra o <strong>direito</strong> (quanto cada pessoa tem a receber). A <strong>conta
+corrente</strong> mostra o <strong>caixa</strong>: o que <strong>efetivamente entrou e saiu</strong> da corretora.
+Quando uma comissão é confirmada, ela vira <strong>crédito</strong> na conta; o aluguel, a
+energia e os repasses são <strong>débitos</strong>. É o extrato do dinheiro de verdade.</p>
+<p>São <strong>quatro telas</strong>, na seção <strong>Conta corrente</strong> do menu:</p>
+<table>
+<thead>
+<tr>
+<th>Tela</th>
+<th>Quem vê</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meu extrato</strong></td>
+<td>todos</td>
+<td>os lançamentos da <strong>própria pessoa</strong></td>
+</tr>
+<tr>
+<td><strong>Saldo e movimentos</strong></td>
+<td>gestão</td>
+<td>saldo e extrato <strong>da unidade</strong> (site)</td>
+</tr>
+<tr>
+<td><strong>Saldo consolidado</strong></td>
+<td>gestão</td>
+<td>saldo <strong>por unidade</strong> + total da empresa</td>
+</tr>
+<tr>
+<td><strong>Novo lançamento</strong></td>
+<td>admin · gerente · financeiro</td>
+<td>registrar uma entrada/saída <strong>manual</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition info">
+<p class="admonition-title">O menu vem do servidor (RBAC)</p>
+<p>"Meu extrato" aparece para <strong>todos</strong>. "Saldo e movimentos" e "Saldo
+consolidado" só aparecem para quem tem permissão de leitura na conta
+(<code>admin</code>, <code>gerente</code>, <code>financeiro</code>). <strong>Vendedor e operacional não veem</strong> a
+visão da corretora — e o botão <strong>Novo lançamento</strong> fica <strong>desabilitado</strong> para
+quem não pode lançar. Não é bug: é o acesso.</p>
+</div>
+<h2 id="151-credito-ou-debito-vem-do-tipo-nao-do-sinal">15.1 · Crédito ou débito vem do <strong>tipo</strong>, não do sinal<a class="headerlink" href="#151-credito-ou-debito-vem-do-tipo-nao-do-sinal" title="Permanent link">&para;</a></h2>
+<p>Um ponto que confunde: no extrato <strong>o valor nunca é negativo</strong>. Quem decide se o
+lançamento é <strong>entrada (crédito)</strong> ou <strong>saída (débito)</strong> é o <strong>tipo do movimento</strong>
+(sua <em>natureza</em>), não o sinal do número. As <strong>saídas aparecem em vermelho</strong>; as
+entradas, em cor neutra.</p>
+<div class="admonition warning">
+<p class="admonition-title">Valor sempre positivo</p>
+<p>Digite <code>150,00</code> tanto para uma despesa quanto para uma receita. O <strong>tipo</strong>
+(ex.: <em>Aluguel</em> = débito; <em>Comissão confirmada</em> = crédito) é que define o lado.
+Como no resto do sistema, <strong>dinheiro é decimal de 4 casas</strong> — digite
+<code>1500,00</code>, o sistema guarda o valor exato.</p>
+</div>
+<h2 id="152-meu-extrato-o-que-e-meu">15.2 · Meu extrato — o que é meu<a class="headerlink" href="#152-meu-extrato-o-que-e-meu" title="Permanent link">&para;</a></h2>
+<p><strong>Onde:</strong> menu → <strong>Conta corrente</strong> → <strong>Meu extrato</strong>.</p>
+<p>Qualquer pessoa vê aqui os <strong>seus</strong> lançamentos: data, tipo, descrição e valor —
+tipicamente as <strong>comissões confirmadas</strong> creditadas a ela (o espelho, no caixa,
+do que Recebíveis mostra como direito). O vendedor <strong>nunca</strong> vê o agregado da
+corretora, só o próprio.</p>
+<h2 id="153-saldo-e-movimentos-o-caixa-da-unidade">15.3 · Saldo e movimentos — o caixa da unidade<a class="headerlink" href="#153-saldo-e-movimentos-o-caixa-da-unidade" title="Permanent link">&para;</a></h2>
+<p><strong>Onde:</strong> menu → <strong>Conta corrente</strong> → <strong>Saldo e movimentos</strong> (gestão).</p>
+<p>O <strong>saldo atual</strong> da unidade fica no topo, com <strong>tiles de resumo por categoria</strong>.
+Abaixo, o extrato do <strong>período</strong> — por padrão os <strong>últimos 31 dias</strong> — com filtro
+por <strong>categoria</strong> e botão <strong>Exportar CSV</strong>.</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img"
+     aria-label="Tela Saldo e movimentos: saldo, resumo por categoria, filtro de período e extrato"
+     style="width:100%;height:auto;color:var(--md-default-fg-color);font-family:var(--md-text-font-family,system-ui,sans-serif)">
+  <rect x="4" y="4" width="752" height="352" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+  <line x1="4" y1="38" x2="756" y2="38" stroke="currentColor" stroke-opacity="0.2"/>
+  <circle cx="24" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/><circle cx="38" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/><circle cx="52" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/>
+  <rect x="80" y="11" width="300" height="20" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="94" y="25" font-size="11" fill="currentColor" fill-opacity="0.55">webd.gestao.one — Senna (dono/admin)</text>
+  <text x="520" y="25" font-size="11" fill="currentColor" fill-opacity="0.75">+ Novo lançamento</text><rect x="505" y="10" width="130" height="22" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.3"/>
+
+  <text x="22" y="66" font-size="17" font-weight="700" fill="currentColor">Conta corrente</text>
+  <!-- tiles -->
+  <rect x="22" y="80" width="150" height="56" rx="8" fill="currentColor" fill-opacity="0.06"/>
+  <text x="34" y="100" font-size="9.5" font-weight="700" fill="currentColor" fill-opacity="0.5">SALDO ATUAL</text>
+  <text x="34" y="122" font-size="18" font-weight="700" fill="currentColor">R$ 1.350,00</text>
+  <rect x="182" y="80" width="150" height="56" rx="8" fill="currentColor" fill-opacity="0.04"/>
+  <text x="194" y="100" font-size="9.5" font-weight="700" fill="currentColor" fill-opacity="0.5">COMISSÕES</text>
+  <text x="194" y="122" font-size="15" font-weight="600" fill="currentColor">R$ 1.890,00</text>
+  <rect x="342" y="80" width="150" height="56" rx="8" fill="currentColor" fill-opacity="0.04"/>
+  <text x="354" y="100" font-size="9.5" font-weight="700" fill="currentColor" fill-opacity="0.5">OCUPAÇÃO</text>
+  <text x="354" y="122" font-size="15" font-weight="600" fill="currentColor">R$ 540,00</text>
+
+  <!-- filtros -->
+  <text x="22" y="162" font-size="10" fill="currentColor" fill-opacity="0.55">Início</text><rect x="22" y="168" width="110" height="24" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="32" y="184" font-size="11" fill="currentColor">01/11/2026</text>
+  <text x="146" y="162" font-size="10" fill="currentColor" fill-opacity="0.55">Fim</text><rect x="146" y="168" width="110" height="24" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="156" y="184" font-size="11" fill="currentColor">01/12/2026</text>
+  <text x="270" y="162" font-size="10" fill="currentColor" fill-opacity="0.55">Categoria</text><rect x="270" y="168" width="150" height="24" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="280" y="184" font-size="11" fill="currentColor">Todas ▾</text>
+  <rect x="636" y="168" width="100" height="24" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.3"/><text x="686" y="184" font-size="11" text-anchor="middle" fill="currentColor" fill-opacity="0.75">Exportar CSV</text>
+
+  <!-- tabela -->
+  <line x1="22" y1="210" x2="738" y2="210" stroke="currentColor" stroke-opacity="0.2"/>
+  <g font-size="9.5" font-weight="700" fill="currentColor" fill-opacity="0.5"><text x="22" y="224">TIPO</text><text x="250" y="224">DATA</text><text x="360" y="224">CATEGORIA</text><text x="520" y="224">DESCRIÇÃO</text><text x="736" y="224" text-anchor="end">VALOR</text></g>
+  <g font-size="12">
+    <text x="22" y="250" fill="currentColor">Comissão confirmada</text><text x="250" y="250" fill="currentColor" fill-opacity="0.7">28/11/2026</text><text x="360" y="250" fill="currentColor" fill-opacity="0.7">COMISSÕES</text><text x="520" y="250" fill="currentColor" fill-opacity="0.7">APÓLICE #1024</text><text x="736" y="250" text-anchor="end" font-weight="600" fill="currentColor">R$ 1.890,00</text>
+    <text x="22" y="276" fill="currentColor">Aluguel</text><text x="250" y="276" fill="currentColor" fill-opacity="0.7">25/11/2026</text><text x="360" y="276" fill="currentColor" fill-opacity="0.7">OCUPAÇÃO</text><text x="520" y="276" fill="currentColor" fill-opacity="0.7">SALA 302</text><text x="736" y="276" text-anchor="end" font-weight="600" fill="#d4504a">−R$ 500,00</text>
+    <text x="22" y="302" fill="currentColor">Energia elétrica</text><text x="250" y="302" fill="currentColor" fill-opacity="0.7">22/11/2026</text><text x="360" y="302" fill="currentColor" fill-opacity="0.7">OCUPAÇÃO</text><text x="520" y="302" fill="currentColor" fill-opacity="0.7">NOV/2026</text><text x="736" y="302" text-anchor="end" font-weight="600" fill="#d4504a">−R$ 40,00</text>
+    <text x="22" y="328" fill="currentColor">Repasse ao vendedor</text><text x="250" y="328" fill="currentColor" fill-opacity="0.7">20/11/2026</text><text x="360" y="328" fill="currentColor" fill-opacity="0.7">COMISSIONAMENTO</text><text x="520" y="328" fill="currentColor" fill-opacity="0.7">MASSA</text><text x="736" y="328" text-anchor="end" font-weight="600" fill="#d4504a">−R$ 135,00</text>
+  </g>
+</svg>
+<figcaption>Tela <strong>Saldo e movimentos</strong> — saldo, resumo por categoria e extrato do período (saídas em vermelho).</figcaption>
+</figure>
+
+<div class="admonition note">
+<p class="admonition-title">Por que o período é de até 31 dias</p>
+<p>O extrato trabalha em <strong>janelas de no máximo 31 dias</strong> — mantém a tela rápida
+e o relatório legível. Escolheu um intervalo maior? O sistema avisa e pede para
+ajustar as datas. Para outro mês, é só mover a janela. O <strong>Exportar CSV</strong> leva
+exatamente o recorte na tela — abre no Excel para conferência ou relatório.</p>
+</div>
+<h2 id="154-novo-lancamento-registrar-na-mao">15.4 · Novo lançamento — registrar na mão<a class="headerlink" href="#154-novo-lancamento-registrar-na-mao" title="Permanent link">&para;</a></h2>
+<p><strong>Quem:</strong> <code>admin</code>, <code>gerente</code> ou <code>financeiro</code>. <strong>Onde:</strong> botão <strong>Novo lançamento</strong>,
+no topo de <em>Saldo e movimentos</em>.</p>
+<p>Nem tudo vem de comissão: aluguel, energia, tarifas, um repasse. Esses entram
+<strong>manualmente</strong>. Você <strong>não escolhe a conta</strong> — o lançamento cai na conta da
+<strong>unidade ativa</strong> (o sistema resolve pelo contexto). Preencha:</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img"
+     aria-label="Diálogo Novo lançamento com tipo, valor, data, categoria e descrição"
+     style="width:100%;height:auto;max-width:460px;color:var(--md-default-fg-color);font-family:var(--md-text-font-family,system-ui,sans-serif)">
+  <rect x="4" y="4" width="512" height="322" rx="12" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+  <text x="28" y="40" font-size="16" font-weight="700" fill="currentColor">Novo lançamento</text>
+  <text x="488" y="40" font-size="16" text-anchor="end" fill="currentColor" fill-opacity="0.5">✕</text>
+  <g font-size="10.5" font-weight="700" fill="currentColor" fill-opacity="0.55">
+    <text x="28" y="74">TIPO</text><text x="28" y="134">VALOR</text><text x="270" y="134">DATA DE COMPETÊNCIA</text><text x="28" y="194">CATEGORIA (OPCIONAL)</text><text x="28" y="254">DESCRIÇÃO (OPCIONAL)</text>
+  </g>
+  <rect x="28" y="80" width="460" height="26" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="40" y="98" font-size="12" fill="currentColor">Aluguel · saída ▾</text>
+  <rect x="28" y="140" width="220" height="26" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="238" y="158" font-size="12" text-anchor="end" fill="currentColor">500,00</text>
+  <rect x="270" y="140" width="218" height="26" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="282" y="158" font-size="12" fill="currentColor">25/11/2026</text>
+  <rect x="28" y="200" width="460" height="26" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="40" y="218" font-size="12" fill="currentColor">OCUPAÇÃO</text>
+  <rect x="28" y="260" width="460" height="30" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="40" y="279" font-size="12" fill="currentColor">ALUGUEL SALA 302 — NOV/2026</text>
+  <rect x="300" y="300" width="90" height="22" rx="6" fill="none" stroke="currentColor" stroke-opacity="0.3"/><text x="345" y="315" font-size="11" text-anchor="middle" fill="currentColor" fill-opacity="0.7">Cancelar</text>
+  <rect x="398" y="300" width="90" height="22" rx="6" fill="currentColor" fill-opacity="0.85"/><text x="443" y="315" font-size="11" text-anchor="middle" fill="var(--md-default-bg-color)">Lançar</text>
+</svg>
+<figcaption>Diálogo <strong>Novo lançamento</strong> — o tipo define entrada/saída; o valor é sempre positivo.</figcaption>
+</figure>
+
+<ul>
+<li><strong>Tipo</strong> — define a natureza (entrada/saída). Ex.: <em>Aluguel</em> (saída), <em>Ajuste de crédito</em> (entrada).</li>
+<li><strong>Valor</strong> — decimal, <strong>sempre positivo</strong> (<code>500,00</code>).</li>
+<li><strong>Data de competência</strong> — a que dia o lançamento pertence (padrão: hoje).</li>
+<li><strong>Categoria</strong> e <strong>descrição</strong> — opcionais; gravadas em <strong>MAIÚSCULO</strong>. A categoria
+  alimenta os <strong>tiles de resumo</strong> e o <strong>filtro</strong> do extrato.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Clicar duas vezes não duplica</p>
+<p>O lançamento é protegido contra <strong>duplo-clique e reenvio</strong>: se a rede oscilar e
+você clicar de novo, o sistema reconhece e <strong>não cria um movimento repetido</strong>.</p>
+</div>
+<h2 id="155-saldo-consolidado-todas-as-unidades">15.5 · Saldo consolidado — todas as unidades<a class="headerlink" href="#155-saldo-consolidado-todas-as-unidades" title="Permanent link">&para;</a></h2>
+<p><strong>Onde:</strong> menu → <strong>Conta corrente</strong> → <strong>Saldo consolidado</strong> (gestão).</p>
+<p>Corretora com mais de uma <strong>unidade</strong> (site)? Esta tela traz <strong>um cartão por
+unidade</strong> com o saldo de cada conta e o <strong>total somado</strong> no topo. Clicar numa
+unidade <strong>abre o extrato</strong> dela.</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" role="img"
+     aria-label="Tela Saldo consolidado com um cartão por unidade e total da empresa"
+     style="width:100%;height:auto;color:var(--md-default-fg-color);font-family:var(--md-text-font-family,system-ui,sans-serif)">
+  <rect x="4" y="4" width="752" height="232" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.35"/>
+  <line x1="4" y1="38" x2="756" y2="38" stroke="currentColor" stroke-opacity="0.2"/>
+  <circle cx="24" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/><circle cx="38" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/><circle cx="52" cy="21" r="4" fill="currentColor" fill-opacity="0.4"/>
+  <rect x="80" y="11" width="300" height="20" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.25"/><text x="94" y="25" font-size="11" fill="currentColor" fill-opacity="0.55">webd.gestao.one — Senna (dono/admin)</text>
+  <text x="22" y="66" font-size="17" font-weight="700" fill="currentColor">Saldo consolidado</text>
+  <rect x="22" y="80" width="716" height="44" rx="8" fill="currentColor" fill-opacity="0.06"/>
+  <text x="34" y="98" font-size="9.5" font-weight="700" fill="currentColor" fill-opacity="0.5">TOTAL CONSOLIDADO</text><text x="34" y="117" font-size="18" font-weight="700" fill="currentColor">R$ 2.100,00</text>
+  <text x="726" y="108" font-size="11" text-anchor="end" fill="currentColor" fill-opacity="0.55">2 unidades</text>
+  <!-- cards -->
+  <rect x="22" y="138" width="350" height="78" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.2"/>
+  <text x="38" y="166" font-size="13" font-weight="600" fill="currentColor">Matriz — São Paulo</text><text x="38" y="186" font-size="10.5" fill="currentColor" fill-opacity="0.5">conta ativa</text><text x="356" y="178" font-size="15" text-anchor="end" font-weight="700" fill="currentColor">R$ 1.350,00</text><text x="356" y="198" font-size="11" text-anchor="end" fill="currentColor" fill-opacity="0.4">abrir extrato →</text>
+  <rect x="388" y="138" width="350" height="78" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.2"/>
+  <text x="404" y="166" font-size="13" font-weight="600" fill="currentColor">Filial — Campinas</text><text x="404" y="186" font-size="10.5" fill="currentColor" fill-opacity="0.5">conta ativa</text><text x="722" y="178" font-size="15" text-anchor="end" font-weight="700" fill="currentColor">R$ 750,00</text><text x="722" y="198" font-size="11" text-anchor="end" fill="currentColor" fill-opacity="0.4">abrir extrato →</text>
+</svg>
+<figcaption>Tela <strong>Saldo consolidado</strong> — saldo por unidade e total da empresa.</figcaption>
+</figure>
+
+<div class="admonition info">
+<p class="admonition-title">Só as unidades que você pode ver</p>
+<p>A lista traz <strong>apenas as unidades que o seu acesso alcança</strong> — o total é a soma
+dessas. Se faltar uma unidade, é permissão: fale com o administrador. Ao clicar,
+o sistema <strong>troca a unidade ativa</strong> e abre <em>Saldo e movimentos</em> dela.</p>
+</div>
+<h2 id="recebiveis-conta-corrente">Recebíveis × conta corrente<a class="headerlink" href="#recebiveis-conta-corrente" title="Permanent link">&para;</a></h2>
+<p>Fecham o ciclo juntos, mas respondem a perguntas diferentes:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Recebíveis</th>
+<th>Conta corrente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pergunta</td>
+<td>Quanto cada um <strong>tem a receber</strong>?</td>
+<td>O que <strong>entrou e saiu</strong> do caixa?</td>
+</tr>
+<tr>
+<td>Origem</td>
+<td>rateio das comissões confirmadas</td>
+<td>comissões <strong>+ lançamentos manuais</strong></td>
+</tr>
+<tr>
+<td>Visão da pessoa</td>
+<td>o seu direito</td>
+<td>o seu extrato</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition success">
+<p class="admonition-title">O caixa fecha o ciclo</p>
+<p>Do <strong>zero</strong> (uma conta) à <strong>comissão distribuída</strong> (Recebíveis) e ao <strong>caixa</strong>
+(conta corrente). Recebíveis é o <strong>direito</strong>; a conta corrente é o <strong>dinheiro</strong>.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "navigation.instant", "navigation.tracking", "toc.follow", "content.code.copy", "search.suggest", "search.highlight"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
