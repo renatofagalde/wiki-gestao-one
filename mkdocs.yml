@@ -71,7 +71,7 @@ nav:
           - 12 · Proposta e emissão da apólice: cookbook/corretora/12-proposta-apolice.md
           - 13 · Confirmar as comissões: cookbook/corretora/13-confirmar-comissoes.md
           - 14 · Recebíveis — o dinheiro: cookbook/corretora/14-recebiveis.md
-          - 15 · Conta corrente — o caixa: cookbook/corretora/15-conta-corrente.md
+      - Conta corrente: cookbook/conta-corrente.md
       - SS2:
           - Painel Web:
               - Visão geral: cookbook/ss2/painel-web/index.md
