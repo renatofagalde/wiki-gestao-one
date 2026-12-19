@@ -98,13 +98,12 @@ A demonstração mais convincente do produto:
 
 ## Conta corrente (o caixa)
 
-Recebíveis mostra o **direito** (quanto cada um tem a receber). O próximo passo
-mostra o **caixa** — o que efetivamente entrou e saiu:
+Recebíveis mostra o **direito** (quanto cada um tem a receber). O **caixa** — o
+que efetivamente entrou e saiu — fica no tópico
+[**Conta corrente**](../conta-corrente.md): saldo da corretora, extrato por
+período, lançamento manual e saldo consolidado por unidade.
 
-[**15 · Conta corrente — o caixa**](15-conta-corrente.md) → saldo da corretora,
-extrato por período, lançamento manual e saldo consolidado por unidade.
-
-!!! success "Quase lá"
+!!! success "Fim do roteiro"
     Do **zero** (uma conta) ao **dinheiro distribuído** por uma regra que você mesmo
-    desenhou. Falta só ver o **caixa**: siga para o
-    [passo 15 — Conta corrente](15-conta-corrente.md).
+    desenhou. Esse é o ciclo completo da Corretora — os 14 passos, uma tela de cada
+    vez. O **caixa** continua no tópico [Conta corrente](../conta-corrente.md).
