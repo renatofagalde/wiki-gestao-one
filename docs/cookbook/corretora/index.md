@@ -48,7 +48,7 @@ Conta
                   ↓
         Cliente → Lead → Proposta → APÓLICE
                   ↓
-        Confirmar comissões → Recebíveis (o direito) → Conta corrente (o caixa)
+        Confirmar comissões → Recebíveis (o dinheiro)
 ```
 
 ## Convenções que valem em todo o sistema
@@ -80,7 +80,6 @@ resultado** — o que muda no sistema e quem passa a enxergar o quê.
 12. [Proposta e emissão da apólice](12-proposta-apolice.md)
 13. [Confirmar as comissões](13-confirmar-comissoes.md)
 14. [Recebíveis — o dinheiro distribuído](14-recebiveis.md)
-15. [Conta corrente — o caixa](15-conta-corrente.md)
 
 !!! tip "Quem faz o quê no começo"
     O **dono** cria a corretora (passo 2) e convida a equipe (passo 3). Quem **é
