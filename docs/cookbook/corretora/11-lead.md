@@ -8,6 +8,12 @@ produto**, com um **vendedor responsável**. Quando o cliente decide fechar, voc
     O vendedor que você escolhe aqui é quem receberá a fatia **`seller`** no rateio.
     No exemplo, é o **Massa**.
 
+!!! tip "O lead pode nascer de uma cotação ganha"
+    Além de criar o lead à mão, uma venda **ganha** no
+    [Multiplicador](multiplicador/index.md) gera o lead automaticamente, já ligado ao
+    cliente — veja [Ganho → venda](multiplicador/05-gerar-lead.md). Nesse caso, pule
+    direto para **Converter** abaixo.
+
 ## A tela — Leads
 
 **Onde:** menu → **Comissões** → **Leads**.
