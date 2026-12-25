@@ -1,8 +1,9 @@
-# 11 · Abrir e converter o lead
+# 16 · Converter o lead
 
 O **lead** é a oportunidade de venda: liga **uma pessoa** (o cliente) a **um
-produto**, com um **vendedor responsável**. Quando o cliente decide fechar, você
-**converte** o lead — o passo antes da proposta.
+produto**, com um **vendedor responsável**. Vindo do [passo 15](15-gerar-lead.md),
+o lead **já existe** no funil — aqui você escolhe o vendedor e o **converte**, o
+passo antes da proposta. (Dá também para criar um lead do zero, por este caminho.)
 
 !!! note "O vendedor do lead decide a comissão"
     O vendedor que você escolhe aqui é quem receberá a fatia **`seller`** no rateio.
@@ -10,8 +11,8 @@ produto**, com um **vendedor responsável**. Quando o cliente decide fechar, voc
 
 !!! tip "O lead pode nascer de uma cotação ganha"
     Além de criar o lead à mão, uma venda **ganha** no
-    [Multiplicador](multiplicador/index.md) gera o lead automaticamente, já ligado ao
-    cliente — veja [Ganho → venda](multiplicador/05-gerar-lead.md). Nesse caso, pule
+    [Multiplicador](12-cotar.md) gera o lead automaticamente, já ligado ao
+    cliente — veja [Ganho → venda](15-gerar-lead.md). Nesse caso, pule
     direto para **Converter** abaixo.
 
 ## A tela — Leads
@@ -58,7 +59,7 @@ Anote observações da conversa no campo de **notas** do lead, se quiser.
 
 !!! info "Não acho a pessoa na busca"
     O lead só liga a quem **já está cadastrado**. Se a pessoa não aparece,
-    [cadastre-a antes](10-cliente.md).
+    [cadastre-a antes](11-cliente.md).
 
 !!! warning "Converter não tem volta"
     **Converter** não dá para desfazer. Ele não cria a apólice nem a comissão —
@@ -68,4 +69,4 @@ Anote observações da conversa no campo de **notas** do lead, se quiser.
 !!! success "Checkpoint"
     O lead aparece como **convertido**, pronto para a proposta.
 
-→ Próximo: [12 · Proposta e emissão da apólice](12-proposta-apolice.md)
+→ Próximo: [17 · Proposta e emissão da apólice](17-proposta-apolice.md)
