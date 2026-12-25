@@ -1,4 +1,4 @@
-# 4 · Fechar — escolher e marcar ganho ou perdido
+# 14 · Fechar — escolher e marcar ganho ou perdido
 
 Depois de comparar, você **escolhe um produto** e registra o **desfecho** da
 cotação: **ganho** (o cliente fechou) ou **perdido** (não fechou). Esse fechamento
@@ -71,4 +71,4 @@ cotação: **ganho** (o cliente fechou) ou **perdido** (não fechou). Esse fecha
     A cotação tem um desfecho. Se foi **ganho**, o próximo passo leva a venda para o
     funil de comissão.
 
-→ Próximo: [5 · Ganho → venda — gerar o lead e a proposta](05-gerar-lead.md)
+→ Próximo: [15 · Ganho → venda — gerar o lead](15-gerar-lead.md)
