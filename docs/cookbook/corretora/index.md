@@ -47,9 +47,22 @@ Conta
         Catálogo → Plano de comissão → Faixas de rateio
                   ↓
         Cliente → Lead → Proposta → APÓLICE
+                  ↑
+     ┌────────────┘
+     Multiplicador: Produtos oferecidos → Cotar → Comparar → GANHO
                   ↓
         Confirmar comissões → Recebíveis (o dinheiro)
 ```
+
+## O Multiplicador — a venda começa aqui
+
+O **[Multiplicador](multiplicador/index.md)** é o multicálculo: cote um cliente
+contra **todos os planos** que a corretora oferece, compare os preços lado a lado,
+feche o negócio e, ao **ganhar**, leve a venda direto para o funil — o lead e a
+proposta nascem já com os dados da cotação. É o caminho moderno para chegar ao
+**Lead** e à **Proposta** dos passos 11 e 12, sem redigitar preço.
+
+Tem trilha própria: [O Multiplicador — cotar, comparar e fechar](multiplicador/index.md).
 
 ## Convenções que valem em todo o sistema
 
@@ -80,6 +93,9 @@ resultado** — o que muda no sistema e quem passa a enxergar o quê.
 12. [Proposta e emissão da apólice](12-proposta-apolice.md)
 13. [Confirmar as comissões](13-confirmar-comissoes.md)
 14. [Recebíveis — o dinheiro distribuído](14-recebiveis.md)
+
+E, em paralelo à venda, a trilha do **[Multiplicador](multiplicador/index.md)**
+(produtos oferecidos → cotar → comparar → fechar → gerar o lead).
 
 !!! tip "Quem faz o quê no começo"
     O **dono** cria a corretora (passo 2) e convida a equipe (passo 3). Quem **é
