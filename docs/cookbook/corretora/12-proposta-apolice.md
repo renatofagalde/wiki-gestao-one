@@ -55,6 +55,13 @@ de comissão**. É o momento em que a venda vira contrato.
 | **3** | Botão **Enviar** | Marcar como **enviada** ao cliente | Estado intermediário, ainda sem apólice |
 | **4** | Botão **Aceitar** | Fechar a venda | Gera a **apólice** e as parcelas — **irreversível** |
 
+!!! tip "Veio do Multiplicador? O prêmio já vem preenchido"
+    Se o lead nasceu de uma cotação **ganha** no [Multiplicador](multiplicador/index.md),
+    ao escolher esse cliente o **Prêmio mensal** já vem preenchido com o preço
+    escolhido e **12 parcelas**, e um aviso lembra o produto. Você confere, escolhe o
+    **plano de comissão** e segue — sem redigitar valor. Veja
+    [Ganho → venda](multiplicador/05-gerar-lead.md).
+
 ## Os estados da proposta
 
 | Estado | O que significa |

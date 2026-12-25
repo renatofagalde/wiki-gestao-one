@@ -71,6 +71,13 @@ nav:
           - 12 · Proposta e emissão da apólice: cookbook/corretora/12-proposta-apolice.md
           - 13 · Confirmar as comissões: cookbook/corretora/13-confirmar-comissoes.md
           - 14 · Recebíveis — o dinheiro: cookbook/corretora/14-recebiveis.md
+          - O Multiplicador:
+              - Visão geral: cookbook/corretora/multiplicador/index.md
+              - 1 · Produtos oferecidos: cookbook/corretora/multiplicador/01-produtos-oferecidos.md
+              - 2 · Nova cotação: cookbook/corretora/multiplicador/02-cotar.md
+              - 3 · O comparativo: cookbook/corretora/multiplicador/03-comparativo.md
+              - 4 · Fechar: cookbook/corretora/multiplicador/04-fechar.md
+              - 5 · Ganho → venda: cookbook/corretora/multiplicador/05-gerar-lead.md
       - Conta corrente: cookbook/conta-corrente.md
       - SS2:
           - Painel Web:
