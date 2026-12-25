@@ -174,7 +174,7 @@ unidade **abre o extrato** dela.
 
 ## Recebíveis × conta corrente
 
-Anda junto com os [Recebíveis](corretora/14-recebiveis.md): fecham o ciclo, mas
+Anda junto com os [Recebíveis](corretora/19-recebiveis.md): fecham o ciclo, mas
 respondem a perguntas diferentes:
 
 | | Recebíveis | Conta corrente |
