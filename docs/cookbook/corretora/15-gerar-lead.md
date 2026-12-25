@@ -1,4 +1,4 @@
-# 5 · Ganho → venda — gerar o lead e a proposta
+# 15 · Ganho → venda — gerar o lead
 
 É aqui que o Multiplicador e o **funil de comissão** viram **um sistema só**.
 Quando uma cotação é marcada como **ganho**, você a leva para o funil com um
@@ -44,8 +44,8 @@ vem preenchido** com o preço que o cliente escolheu — sem redigitar nada.
 | # | Onde | Ação | Detalhe |
 | --- | --- | --- | --- |
 | **1** | **Gerar lead da venda** | Levar ao funil | Cria um **lead** ligado ao proponente, com uma **nota** citando operadora, produto, preço e a cotação de origem. Aparece *"Lead da venda criado"* e o atalho **Ir para os leads** |
-| **2** | [Leads](../11-lead.md) | **Converter** o lead | No funil, escolha o **vendedor** (ex.: Massa) e **converta** — o passo antes da proposta |
-| **3** | [Propostas](../12-proposta-apolice.md) | Criar a proposta | Ao escolher esse cliente, o **Prêmio mensal** já vem preenchido com o preço da cotação e **12 parcelas**; um aviso lembra o produto escolhido. Escolha o **plano de comissão** e crie |
+| **2** | [Converter o lead](16-lead.md) | **Converter** o lead | No funil, escolha o **vendedor** (ex.: Massa) e **converta** — o passo antes da proposta |
+| **3** | [Proposta](17-proposta-apolice.md) | Criar a proposta | Ao escolher esse cliente, o **Prêmio mensal** já vem preenchido com o preço da cotação e **12 parcelas**; um aviso lembra o produto escolhido. Escolha o **plano de comissão** e crie |
 
 !!! tip "O prêmio já vem preenchido"
     Como o lead nasceu de uma cotação ganha, a tela de **Propostas** reconhece a
@@ -64,7 +64,6 @@ vem preenchido** com o preço que o cliente escolheu — sem redigitar nada.
 
 !!! success "Checkpoint — ciclo fechado"
     A cotação virou **lead**, o lead vira **proposta** (com o prêmio pronto), a
-    proposta vira **apólice** e a apólice gera **comissão**. Daqui o roteiro segue no
-    [cookbook da corretora](../index.md), nos passos de proposta e comissão.
+    proposta vira **apólice** e a apólice gera **comissão**. Daqui o roteiro segue nos passos de **lead**, **proposta** e **comissão**.
 
-→ Voltar: [Visão geral do Multiplicador](index.md) · [Cookbook da corretora](../index.md)
+→ Próximo: [16 · Converter o lead](16-lead.md)

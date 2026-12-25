@@ -1,4 +1,4 @@
-# 13 · Confirmar as comissões
+# 18 · Confirmar as comissões
 
 Ao emitir a apólice, as parcelas nascem **pendentes**. Confirmar uma parcela
 significa "a operadora pagou esta" — e aí o sistema **roda o rateio** e credita
@@ -66,7 +66,7 @@ cada beneficiário. É o passo que transforma a regra do plano em dinheiro credi
 
 !!! info "Confirmar não mostra a divisão"
     A confirmação apenas **libera** a parcela. O quanto cada beneficiário recebeu
-    aparece na [tela de Recebíveis](14-recebiveis.md), não aqui.
+    aparece na [tela de Recebíveis](19-recebiveis.md), não aqui.
 
 !!! danger "Não há estorno pela interface"
     Confirmar é um caminho só de ida pela tela. Confira antes de confirmar em lote;
@@ -76,4 +76,4 @@ cada beneficiário. É o passo que transforma a regra do plano em dinheiro credi
     As parcelas marcadas saem de **pendente**. O rateio já pode ser visto em
     Recebíveis.
 
-→ Próximo: [14 · Recebíveis — o dinheiro distribuído](14-recebiveis.md)
+→ Próximo: [19 · Recebíveis — o dinheiro distribuído](19-recebiveis.md)

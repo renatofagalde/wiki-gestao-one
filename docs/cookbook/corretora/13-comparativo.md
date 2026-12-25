@@ -1,4 +1,4 @@
-# 3 · O comparativo — preços lado a lado
+# 13 · O comparativo — preços lado a lado
 
 Assim que você cota, o sistema mostra o **comparativo**: cada produto oferecido
 com o **preço mensal** daquele risco e uma **situação**. A ordem já ajuda a
@@ -81,7 +81,7 @@ vão para o fim.
 | Situação | Significa | O que fazer |
 | --- | --- | --- |
 | **OK** | Achou preço na tabela vigente | Comparar e, se for o caso, **Escolher** |
-| **sem tabela** | O produto está **oferecido**, mas não há **tabela de preço vigente** na data | Falar com a gestao.one sobre a tabela, ou tirar o produto de [Produtos oferecidos](01-produtos-oferecidos.md) |
+| **sem tabela** | O produto está **oferecido**, mas não há **tabela de preço vigente** na data | Falar com a gestao.one sobre a tabela, ou tirar o produto de [Produtos oferecidos](10-produtos-oferecidos.md) |
 | **sem faixa** | Há tabela, mas **falta a linha** para alguma faixa de idade do risco | A tabela está incompleta para esse perfil — reportar; outras faixas podem ter sido cotadas |
 
 ## Passo a passo
@@ -94,11 +94,11 @@ vão para o fim.
 
 !!! info "Nenhum produto no comparativo?"
     Se a tabela aparece vazia com *"Habilite produtos do ramo para a corretora antes
-    de cotar"*, volte a [Produtos oferecidos](01-produtos-oferecidos.md) e ligue ao
+    de cotar"*, volte a [Produtos oferecidos](10-produtos-oferecidos.md) e ligue ao
     menos um produto de saúde.
 
 !!! success "Checkpoint"
     Você vê os planos lado a lado, com preço e situação, prontos para escolher o
     vencedor com o cliente.
 
-→ Próximo: [4 · Fechar — escolher e marcar ganho ou perdido](04-fechar.md)
+→ Próximo: [14 · Fechar — escolher e marcar ganho ou perdido](14-fechar.md)

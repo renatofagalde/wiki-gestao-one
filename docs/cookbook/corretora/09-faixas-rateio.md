@@ -91,4 +91,4 @@ Repita para as três faixas (parcela 1, parcela 2, da 3ª em diante).
 !!! success "Checkpoint"
     As três faixas com **100%** cada, e o simulador batendo com o esperado.
 
-→ Próximo: [10 · Cadastrar o cliente](10-cliente.md)
+→ Próximo: [10 · Produtos oferecidos — ligar o que você cota](10-produtos-oferecidos.md)

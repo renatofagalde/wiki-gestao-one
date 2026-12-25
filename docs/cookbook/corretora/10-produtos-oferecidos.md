@@ -1,4 +1,4 @@
-# 1 · Produtos oferecidos — ligar o que você cota
+# 10 · Produtos oferecidos — ligar o que você cota
 
 Antes de cotar, diga ao sistema **quais produtos a sua corretora oferece**. A tela
 cruza o **catálogo de preços** (comum a todas as corretoras) com a **sua escolha**:
@@ -86,4 +86,4 @@ lado do nome.
     Os produtos que a Senna Racing quer cotar estão **ligados**. O comparativo do
     Multiplicador já vai considerá-los.
 
-→ Próximo: [2 · Nova cotação — montar o risco](02-cotar.md)
+→ Próximo: [11 · Cadastrar o cliente](11-cliente.md)

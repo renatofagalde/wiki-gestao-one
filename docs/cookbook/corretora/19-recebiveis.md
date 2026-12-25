@@ -1,4 +1,4 @@
-# 14 · Recebíveis — o dinheiro distribuído
+# 19 · Recebíveis — o dinheiro distribuído
 
 É aqui que tudo se fecha: a comissão **confirmada** aparece **creditada a cada
 pessoa**. A gestão vê o total da corretora por beneficiário; o vendedor vê **só o
@@ -103,7 +103,8 @@ que efetivamente entrou e saiu — fica no tópico
 [**Conta corrente**](../conta-corrente.md): saldo da corretora, extrato por
 período, lançamento manual e saldo consolidado por unidade.
 
-!!! success "Fim do roteiro"
+!!! success "Fim da trilha — você virou ninja 🥷"
     Do **zero** (uma conta) ao **dinheiro distribuído** por uma regra que você mesmo
-    desenhou. Esse é o ciclo completo da Corretora — os 14 passos, uma tela de cada
-    vez. O **caixa** continua no tópico [Conta corrente](../conta-corrente.md).
+    desenhou, passando pela venda no **Multiplicador**. Esse é o ciclo completo da
+    corretora — os **19 passos**, uma tela de cada vez. O **caixa** continua no
+    tópico [Conta corrente](../conta-corrente.md).

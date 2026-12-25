@@ -31,8 +31,9 @@ software, e você vê em reais antes de vender"*.
 ## Como usar esta wiki
 
 O **[Cookbook](cookbook/index.md)** é o guia prático, um sistema por vez. Comece
-pelo [Cookbook da Corretora](cookbook/corretora/index.md): um roteiro do zero até
-a comissão paga, com as telas ilustradas passo a passo.
+pela trilha **[Do Zero ao Ninja](cookbook/corretora/index.md)** da Corretora: um
+roteiro único, do primeiro cadastro à comissão paga — passando pela venda no
+Multiplicador —, com cada tela ilustrada, passo a passo.
 
 !!! note "Documentação técnica"
     Logs, SQL, contratos de API e AWS ficam numa wiki **separada e privada**

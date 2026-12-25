@@ -1,7 +1,8 @@
-# 10 · Cadastrar o cliente
+# 11 · Cadastrar o cliente
 
 A venda começa pela **pessoa**: o cliente precisa existir no cadastro antes de
-virar um lead. Esta tela é o cadastro de **Pessoas** (clientes) da corretora.
+você **cotar** no Multiplicador (ele é o proponente da cotação) e, depois, virar
+um lead. Esta tela é o cadastro de **Pessoas** (clientes) da corretora.
 
 ## A tela — Pessoas
 
@@ -54,4 +55,4 @@ virar um lead. Esta tela é o cadastro de **Pessoas** (clientes) da corretora.
 !!! success "Checkpoint"
     O cliente aparece na lista de **Pessoas** e é encontrável pela busca.
 
-→ Próximo: [11 · Abrir e converter o lead](11-lead.md)
+→ Próximo: [12 · Cotar — montar o risco](12-cotar.md)
