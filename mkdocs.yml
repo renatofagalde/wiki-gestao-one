@@ -56,7 +56,7 @@ nav:
   - Cookbook:
       - Visão geral: cookbook/index.md
       - Corretora:
-          - Visão geral: cookbook/corretora/index.md
+          - Do Zero ao Ninja: cookbook/corretora/index.md
           - 1 · Criar sua conta: cookbook/corretora/01-criar-conta.md
           - 2 · Criar a corretora (onboarding): cookbook/corretora/02-criar-corretora.md
           - 3 · Convidar a equipe: cookbook/corretora/03-convidar.md
@@ -66,18 +66,16 @@ nav:
           - 7 · Catálogo — operadoras e produtos: cookbook/corretora/07-operadoras.md
           - 8 · Criar o plano de comissão: cookbook/corretora/08-criar-plano.md
           - 9 · Montar as faixas e o rateio: cookbook/corretora/09-faixas-rateio.md
-          - 10 · Cadastrar o cliente: cookbook/corretora/10-cliente.md
-          - 11 · Abrir e converter o lead: cookbook/corretora/11-lead.md
-          - 12 · Proposta e emissão da apólice: cookbook/corretora/12-proposta-apolice.md
-          - 13 · Confirmar as comissões: cookbook/corretora/13-confirmar-comissoes.md
-          - 14 · Recebíveis — o dinheiro: cookbook/corretora/14-recebiveis.md
-          - O Multiplicador:
-              - Visão geral: cookbook/corretora/multiplicador/index.md
-              - 1 · Produtos oferecidos: cookbook/corretora/multiplicador/01-produtos-oferecidos.md
-              - 2 · Nova cotação: cookbook/corretora/multiplicador/02-cotar.md
-              - 3 · O comparativo: cookbook/corretora/multiplicador/03-comparativo.md
-              - 4 · Fechar: cookbook/corretora/multiplicador/04-fechar.md
-              - 5 · Ganho → venda: cookbook/corretora/multiplicador/05-gerar-lead.md
+          - 10 · Produtos oferecidos: cookbook/corretora/10-produtos-oferecidos.md
+          - 11 · Cadastrar o cliente: cookbook/corretora/11-cliente.md
+          - 12 · Cotar — montar o risco: cookbook/corretora/12-cotar.md
+          - 13 · O comparativo: cookbook/corretora/13-comparativo.md
+          - 14 · Fechar — ganho ou perdido: cookbook/corretora/14-fechar.md
+          - 15 · Ganho → venda (gerar o lead): cookbook/corretora/15-gerar-lead.md
+          - 16 · Converter o lead: cookbook/corretora/16-lead.md
+          - 17 · Proposta e emissão da apólice: cookbook/corretora/17-proposta-apolice.md
+          - 18 · Confirmar as comissões: cookbook/corretora/18-confirmar-comissoes.md
+          - 19 · Recebíveis — o dinheiro: cookbook/corretora/19-recebiveis.md
       - Conta corrente: cookbook/conta-corrente.md
       - SS2:
           - Painel Web:

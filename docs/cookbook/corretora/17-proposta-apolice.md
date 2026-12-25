@@ -1,4 +1,4 @@
-# 12 · Proposta e emissão da apólice
+# 17 · Proposta e emissão da apólice
 
 A proposta liga o **lead convertido** a um **plano de comissão**. Quando o cliente
 aceita, você **Aceita** a proposta — e o sistema gera a **apólice** e as **parcelas
@@ -56,11 +56,11 @@ de comissão**. É o momento em que a venda vira contrato.
 | **4** | Botão **Aceitar** | Fechar a venda | Gera a **apólice** e as parcelas — **irreversível** |
 
 !!! tip "Veio do Multiplicador? O prêmio já vem preenchido"
-    Se o lead nasceu de uma cotação **ganha** no [Multiplicador](multiplicador/index.md),
+    Se o lead nasceu de uma cotação **ganha** no [Multiplicador](12-cotar.md),
     ao escolher esse cliente o **Prêmio mensal** já vem preenchido com o preço
     escolhido e **12 parcelas**, e um aviso lembra o produto. Você confere, escolhe o
     **plano de comissão** e segue — sem redigitar valor. Veja
-    [Ganho → venda](multiplicador/05-gerar-lead.md).
+    [Ganho → venda](15-gerar-lead.md).
 
 ## Os estados da proposta
 
@@ -86,4 +86,4 @@ emitidas — cada venda carrega a regra que valia no dia.
     A apólice aparece e suas parcelas estão como **pendentes**, prontas para
     confirmação.
 
-→ Próximo: [13 · Confirmar as comissões](13-confirmar-comissoes.md)
+→ Próximo: [18 · Confirmar as comissões](18-confirmar-comissoes.md)

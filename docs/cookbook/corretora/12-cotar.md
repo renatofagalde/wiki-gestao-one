@@ -1,4 +1,4 @@
-# 2 · Nova cotação — montar o risco
+# 12 · Cotar — montar o risco
 
 Cotar é descrever o **risco** e mandar o sistema multiplicar contra os produtos
 ligados. O risco de saúde tem quatro partes: **quem é o proponente**, **quantas
@@ -8,6 +8,11 @@ vidas por faixa de idade**, a **acomodação** e se é **com coparticipação**.
     Você não digita preço nenhum — o preço vem do catálogo. Aqui você só descreve
     **o cliente e as vidas**. O cálculo é **na hora**: ao clicar **Cotar**, o
     comparativo já aparece.
+
+!!! info "Antes de cotar"
+    A cotação precisa de um **cliente cadastrado** ([passo 11](11-cliente.md)) e de
+    **produtos ligados** ([passo 10](10-produtos-oferecidos.md)) — só os ligados
+    entram no comparativo.
 
 ## A tela — Nova cotação
 
@@ -92,4 +97,4 @@ vidas por faixa de idade**, a **acomodação** e se é **com coparticipação**.
 !!! success "Checkpoint"
     A cotação foi criada e o **comparativo** apareceu com os produtos ligados.
 
-→ Próximo: [3 · O comparativo — preços lado a lado](03-comparativo.md)
+→ Próximo: [13 · O comparativo — preços lado a lado](13-comparativo.md)
