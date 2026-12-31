@@ -1,14 +1,15 @@
 # SS2 · Linux
 
-!!! note "Em breve"
-    O suporte a **Linux** está no horizonte. Hoje o agente é **Windows-first**.
+!!! warning "Em testes"
+    O agente **Linux** (Debian/systemd) está **em fase de testes** — ainda não
+    liberado para produção. Este guia pode mudar enquanto validamos os coletores.
 
-**O que falta:** os coletores nativos (janela ativa, métricas, screenshot,
-watchers de dispositivo) ainda são implementados só para Windows. A biblioteca de
-serviço usada (`kardianos/service`) já cobre o **systemd** do Linux, então os
-comandos de serviço (`install`/`start`/`stop`/`restart`/`uninstall`) devem
-funcionar quando os coletores de Linux existirem.
+**Status:** há um build de Linux (Debian) **em testes**; os coletores nativos
+(janela ativa, métricas, screenshot, watchers de dispositivo) estão em validação.
+A biblioteca de serviço usada (`kardianos/service`) cobre o **systemd** do Linux,
+então os comandos de serviço (`install`/`start`/`stop`/`restart`/`uninstall`)
+seguem o mesmo padrão dos outros SOs.
 
-Quando disponível, este guia terá o mesmo formato do
+Conforme os testes avançam, este guia terá o mesmo formato do
 [guia de Windows](windows.md): rodar com privilégio (`sudo`), flags, como parar
 (`systemctl stop` vs o `stop` do binário) e como remover.

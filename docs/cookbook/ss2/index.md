@@ -26,12 +26,12 @@ como remover — **separado por ambiente**.
 | **[Windows](windows.md)** | Serviço do Windows (SCM) | **Disponível** |
 | **[macOS](macos.md)** | LaunchAgent (launchd) | **Disponível** |
 | **[Android (APK)](android.md)** | App gerenciado (Android Enterprise) | Fundação / MVP |
-| **Linux** | *(systemd)* | Em breve |
+| **[Linux](linux.md)** | *(systemd)* | **Em testes** |
 
 **Windows** e **macOS** já têm agente completo (coletores nativos + serviço). O
 **[Android](android.md)** roda **só em device corporativo gerenciado** e está na
-fase de fundação/MVP. **Linux** está no horizonte (a biblioteca de serviço usada
-— `kardianos/service` — já cobre systemd), mas os coletores nativos ainda faltam.
+fase de fundação/MVP. **Linux** (Debian/systemd) está **em testes** — agente em validação, ainda não
+liberado para produção.
 Escolha o seu sistema na tabela acima.
 
 ## O nome que importa
