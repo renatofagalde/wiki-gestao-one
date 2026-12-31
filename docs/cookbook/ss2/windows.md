@@ -396,3 +396,75 @@ No `sc query`, o campo **`STATE`** mostra `RUNNING`, `STOPPED` ou `STOP_PENDING`
 | Testar em primeiro plano | `app-ss2-agente.exe --foreground` |
 | Apontar p/ backend local | `app-ss2-agente.exe --foreground --url=http://localhost:8080` |
 | Ver estado | `sc query AppSS2Agente` |
+
+---
+
+## 11. Debug / investigação (prints não aparecem)
+
+Use quando **nenhuma foto** aparece no portal. O fluxo é: o agente tira o print,
+pede a URL de upload (`POST /ss2/upload-urls`), faz o **PUT** direto no S3 e só
+então confirma (`POST /ss2/screenshots/confirm`). Se o PUT falha, nada chega ao
+bucket e nenhuma foto aparece — sessões e atividades seguem normais (vão para a
+API, não para o S3).
+
+### 11a. Ler o log do agente (Windows Event Log)
+
+O agente não grava `.log` em disco; tudo vai para o Event Log (fonte
+`AppSS2Agente`, log `Application`). Ler **não** precisa de Admin.
+
+Últimas 3h, detalhado:
+
+```powershell
+Get-WinEvent -FilterHashtable @{LogName='Application'; ProviderName='AppSS2Agente'; StartTime=(Get-Date).AddHours(-3)} | Sort-Object TimeCreated | Format-List TimeCreated, Message
+```
+
+Só as linhas que interessam (handshake + erro de upload/coleta):
+
+```powershell
+Get-WinEvent -FilterHashtable @{LogName='Application'; ProviderName='AppSS2Agente'; StartTime=(Get-Date).AddHours(-3)} | Where-Object { $_.Message -match 'coleta|handshake|screenshot|upload|EOF|reset|deadline|403' } | Sort-Object TimeCreated | Format-List TimeCreated, Message
+```
+
+Rápido (legado):
+
+```powershell
+Get-EventLog -LogName Application -Source AppSS2Agente -Newest 50 | Format-List TimeGenerated, Message
+```
+
+O que olhar:
+
+- `handshake ok: ... screenshots=true` → captura ligada (não é perfil só-tracking).
+- `coleta: ...` → é a linha que **decide**. Pelo texto do erro:
+    - `...PutURL... EOF` / `connection reset` → inspeção TLS do antivírus/DPI
+      derrubando o host do S3. Mitigação: excluir o `.exe` do agente no antivírus,
+      ou liberar `s3.us-east-1.amazonaws.com` / `*.amazonaws.com` no scan TLS/web.
+    - `403 SignatureDoesNotMatch` / `AccessDenied` → assinatura/permissão (backend).
+    - `context deadline exceeded` / timeout → firewall bloqueando saída para o S3.
+
+### 11b. Rodar em primeiro plano para ver o erro ao vivo
+
+Em `--foreground` o log vai para o **console** — é o jeito mais rápido de ver o
+erro do upload.
+
+!!! warning "`--foreground` NÃO assume o serviço — pare o serviço antes"
+    O `--foreground` roda um **segundo** coletor; não para nem substitui o
+    serviço. Se o serviço estiver rodando, ficam **dois** capturando e subindo
+    (dados duplicados). Pare o serviço primeiro. Controle de serviço exige prompt
+    **Administrador**; o `--foreground` em si roda como seu usuário (sem Admin).
+
+Parar o serviço (Admin):
+
+```powershell
+app-ss2-agente.exe stop
+```
+
+Rodar em primeiro plano (console normal, como seu usuário) e esperar ~1 ciclo de captura (padrão 5 min):
+
+```powershell
+app-ss2-agente.exe --foreground
+```
+
+Religar o serviço ao terminar (Admin):
+
+```powershell
+app-ss2-agente.exe start
+```
