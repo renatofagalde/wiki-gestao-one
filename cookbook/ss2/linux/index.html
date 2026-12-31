@@ -1747,16 +1747,17 @@
 
 
 <h1 id="ss2-linux">SS2 · Linux<a class="headerlink" href="#ss2-linux" title="Permanent link">&para;</a></h1>
-<div class="admonition note">
-<p class="admonition-title">Em breve</p>
-<p>O suporte a <strong>Linux</strong> está no horizonte. Hoje o agente é <strong>Windows-first</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Em testes</p>
+<p>O agente <strong>Linux</strong> (Debian/systemd) está <strong>em fase de testes</strong> — ainda não
+liberado para produção. Este guia pode mudar enquanto validamos os coletores.</p>
 </div>
-<p><strong>O que falta:</strong> os coletores nativos (janela ativa, métricas, screenshot,
-watchers de dispositivo) ainda são implementados só para Windows. A biblioteca de
-serviço usada (<code>kardianos/service</code>) já cobre o <strong>systemd</strong> do Linux, então os
-comandos de serviço (<code>install</code>/<code>start</code>/<code>stop</code>/<code>restart</code>/<code>uninstall</code>) devem
-funcionar quando os coletores de Linux existirem.</p>
-<p>Quando disponível, este guia terá o mesmo formato do
+<p><strong>Status:</strong> há um build de Linux (Debian) <strong>em testes</strong>; os coletores nativos
+(janela ativa, métricas, screenshot, watchers de dispositivo) estão em validação.
+A biblioteca de serviço usada (<code>kardianos/service</code>) cobre o <strong>systemd</strong> do Linux,
+então os comandos de serviço (<code>install</code>/<code>start</code>/<code>stop</code>/<code>restart</code>/<code>uninstall</code>)
+seguem o mesmo padrão dos outros SOs.</p>
+<p>Conforme os testes avançam, este guia terá o mesmo formato do
 <a href="../windows/">guia de Windows</a>: rodar com privilégio (<code>sudo</code>), flags, como parar
 (<code>systemctl stop</code> vs o <code>stop</code> do binário) e como remover.</p>
 

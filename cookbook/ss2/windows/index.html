@@ -1725,6 +1725,45 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#11-debug-investigacao-prints-nao-aparecem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Debug / investigação (prints não aparecem)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Debug / investigação (prints não aparecem)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11a-ler-o-log-do-agente-windows-event-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11a. Ler o log do agente (Windows Event Log)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11b-rodar-em-primeiro-plano-para-ver-o-erro-ao-vivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11b. Rodar em primeiro plano para ver o erro ao vivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2072,6 +2111,45 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#11-debug-investigacao-prints-nao-aparecem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Debug / investigação (prints não aparecem)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Debug / investigação (prints não aparecem)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11a-ler-o-log-do-agente-windows-event-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11a. Ler o log do agente (Windows Event Log)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11b-rodar-em-primeiro-plano-para-ver-o-erro-ao-vivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11b. Rodar em primeiro plano para ver o erro ao vivo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2298,8 +2376,7 @@ Equivalente ao <code>sc stop</code>, mas espera o serviço chegar em “parado�
 <ul>
 <li>Se o <code>stop</code> responder <strong><code>Failed to stop ... O serviço não foi iniciado.</code></strong>,
   <strong>ignore</strong>: só quer dizer que já estava parado. Siga para o <code>uninstall</code>.</li>
-<li>Se mais adiante o <code>Stop-Process</code> disser <strong><code>Não é possível localizar um
-  processo com o nome "app-ss2-agente"</code></strong>, <strong>ignore</strong>: nada estava travando o
+<li>Se mais adiante o <code>Stop-Process</code> disser <strong><code>Não é possível localizar um processo com o nome "app-ss2-agente"</code></strong>, <strong>ignore</strong>: nada estava travando o
   arquivo.</li>
 </ul>
 </div>
@@ -2473,8 +2550,7 @@ encerramento limpo. Use <strong>só</strong> como último recurso — tipicament
 <code>.exe</code> ficou <strong>travado</strong> e nem <code>stop</code> nem <code>sc stop</code> liberaram o arquivo para
 apagar (§7b). Não é o jeito normal de parar o serviço.</p>
 </div>
-<p><strong>Regra de bolso:</strong> no dia a dia use <strong><code>app-ss2-agente.exe stop</code></strong>. Use <strong><code>sc
-stop</code></strong> quando não tiver o binário ou estiver em script. Use <strong><code>Stop-Process</code></strong>
+<p><strong>Regra de bolso:</strong> no dia a dia use <strong><code>app-ss2-agente.exe stop</code></strong>. Use <strong><code>sc stop</code></strong> quando não tiver o binário ou estiver em script. Use <strong><code>Stop-Process</code></strong>
 só para destravar o arquivo antes de apagar.</p>
 <hr />
 <h2 id="9-conferir-o-estado">9. Conferir o estado<a class="headerlink" href="#9-conferir-o-estado" title="Permanent link">&para;</a></h2>
@@ -2578,6 +2654,56 @@ Para investigar, use o <strong>Visualizador de Eventos</strong> (<code>eventvwr.
 </tr>
 </tbody>
 </table>
+<hr />
+<h2 id="11-debug-investigacao-prints-nao-aparecem">11. Debug / investigação (prints não aparecem)<a class="headerlink" href="#11-debug-investigacao-prints-nao-aparecem" title="Permanent link">&para;</a></h2>
+<p>Use quando <strong>nenhuma foto</strong> aparece no portal. O fluxo é: o agente tira o print,
+pede a URL de upload (<code>POST /ss2/upload-urls</code>), faz o <strong>PUT</strong> direto no S3 e só
+então confirma (<code>POST /ss2/screenshots/confirm</code>). Se o PUT falha, nada chega ao
+bucket e nenhuma foto aparece — sessões e atividades seguem normais (vão para a
+API, não para o S3).</p>
+<h3 id="11a-ler-o-log-do-agente-windows-event-log">11a. Ler o log do agente (Windows Event Log)<a class="headerlink" href="#11a-ler-o-log-do-agente-windows-event-log" title="Permanent link">&para;</a></h3>
+<p>O agente não grava <code>.log</code> em disco; tudo vai para o Event Log (fonte
+<code>AppSS2Agente</code>, log <code>Application</code>). Ler <strong>não</strong> precisa de Admin.</p>
+<p>Últimas 3h, detalhado:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="nb">Get-WinEvent</span> <span class="n">-FilterHashtable</span> <span class="p">@{</span><span class="n">LogName</span><span class="p">=</span><span class="s1">'Application'</span><span class="p">;</span> <span class="n">ProviderName</span><span class="p">=</span><span class="s1">'AppSS2Agente'</span><span class="p">;</span> <span class="n">StartTime</span><span class="p">=(</span><span class="nb">Get-Date</span><span class="p">).</span><span class="n">AddHours</span><span class="p">(-</span><span class="n">3</span><span class="p">)}</span> <span class="p">|</span> <span class="nb">Sort-Object</span> <span class="n">TimeCreated</span> <span class="p">|</span> <span class="nb">Format-List</span> <span class="n">TimeCreated</span><span class="p">,</span> <span class="n">Message</span>
+</code></pre></div>
+<p>Só as linhas que interessam (handshake + erro de upload/coleta):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="nb">Get-WinEvent</span> <span class="n">-FilterHashtable</span> <span class="p">@{</span><span class="n">LogName</span><span class="p">=</span><span class="s1">'Application'</span><span class="p">;</span> <span class="n">ProviderName</span><span class="p">=</span><span class="s1">'AppSS2Agente'</span><span class="p">;</span> <span class="n">StartTime</span><span class="p">=(</span><span class="nb">Get-Date</span><span class="p">).</span><span class="n">AddHours</span><span class="p">(-</span><span class="n">3</span><span class="p">)}</span> <span class="p">|</span> <span class="nb">Where-Object</span> <span class="p">{</span> <span class="nv">$_</span><span class="p">.</span><span class="n">Message</span> <span class="o">-match</span> <span class="s1">'coleta|handshake|screenshot|upload|EOF|reset|deadline|403'</span> <span class="p">}</span> <span class="p">|</span> <span class="nb">Sort-Object</span> <span class="n">TimeCreated</span> <span class="p">|</span> <span class="nb">Format-List</span> <span class="n">TimeCreated</span><span class="p">,</span> <span class="n">Message</span>
+</code></pre></div>
+<p>Rápido (legado):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="nb">Get-EventLog</span> <span class="n">-LogName</span> <span class="n">Application</span> <span class="n">-Source</span> <span class="n">AppSS2Agente</span> <span class="n">-Newest</span> <span class="n">50</span> <span class="p">|</span> <span class="nb">Format-List</span> <span class="n">TimeGenerated</span><span class="p">,</span> <span class="n">Message</span>
+</code></pre></div>
+<p>O que olhar:</p>
+<ul>
+<li><code>handshake ok: ... screenshots=true</code> → captura ligada (não é perfil só-tracking).</li>
+<li><code>coleta: ...</code> → é a linha que <strong>decide</strong>. Pelo texto do erro:<ul>
+<li><code>...PutURL... EOF</code> / <code>connection reset</code> → inspeção TLS do antivírus/DPI
+  derrubando o host do S3. Mitigação: excluir o <code>.exe</code> do agente no antivírus,
+  ou liberar <code>s3.us-east-1.amazonaws.com</code> / <code>*.amazonaws.com</code> no scan TLS/web.</li>
+<li><code>403 SignatureDoesNotMatch</code> / <code>AccessDenied</code> → assinatura/permissão (backend).</li>
+<li><code>context deadline exceeded</code> / timeout → firewall bloqueando saída para o S3.</li>
+</ul>
+</li>
+</ul>
+<h3 id="11b-rodar-em-primeiro-plano-para-ver-o-erro-ao-vivo">11b. Rodar em primeiro plano para ver o erro ao vivo<a class="headerlink" href="#11b-rodar-em-primeiro-plano-para-ver-o-erro-ao-vivo" title="Permanent link">&para;</a></h3>
+<p>Em <code>--foreground</code> o log vai para o <strong>console</strong> — é o jeito mais rápido de ver o
+erro do upload.</p>
+<div class="admonition warning">
+<p class="admonition-title"><code>--foreground</code> NÃO assume o serviço — pare o serviço antes</p>
+<p>O <code>--foreground</code> roda um <strong>segundo</strong> coletor; não para nem substitui o
+serviço. Se o serviço estiver rodando, ficam <strong>dois</strong> capturando e subindo
+(dados duplicados). Pare o serviço primeiro. Controle de serviço exige prompt
+<strong>Administrador</strong>; o <code>--foreground</code> em si roda como seu usuário (sem Admin).</p>
+</div>
+<p>Parar o serviço (Admin):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="n">app-ss2-agente</span><span class="p">.</span><span class="n">exe</span> <span class="n">stop</span>
+</code></pre></div>
+<p>Rodar em primeiro plano (console normal, como seu usuário) e esperar ~1 ciclo de captura (padrão 5 min):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="n">app-ss2-agente</span><span class="p">.</span><span class="n">exe</span> <span class="p">-</span><span class="n">-foreground</span>
+</code></pre></div>
+<p>Religar o serviço ao terminar (Admin):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">app-ss2-agente</span><span class="p">.</span><span class="n">exe</span> <span class="nb">start</span>
+</code></pre></div>
 
 
 
